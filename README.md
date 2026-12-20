@@ -117,6 +117,7 @@
 | 8 | [**JetBrains/thinkrail**](https://github.com/JetBrains/thinkrail) | 8.4k | TypeScript | 2026-11-23 | ThinkRail is the agentic IDE that gets better every time you use it |
 | 9 | [**kyegomez/swarms**](https://github.com/kyegomez/swarms) | 7.4k | Python | 2026-11-22 | The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai |
 | 10 | [**ModelEngine-Group/nexent**](https://github.com/ModelEngine-Group/nexent) | 6.2k | Python | 2026-11-23 | Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering princ… |
+| - | [ReMynd](https://remyndai.com) | - | - | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 <details>
 <summary>Show 2 more</summary>
